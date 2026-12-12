@@ -1,0 +1,457 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    margin: 0%;
+    padding-top:80px ;
+}
+
+.hero{
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    width: 100vw;
+    height: 80px;
+    z-index: 1000;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2% 9%;
+    /* margin: 20px 135px 20px 155px ; */
+}
+
+
+.buttons{
+    border-style: none;
+    /* margin: 20px; */
+    margin-top: 20px;
+    margin-left: 200px;
+    
+}
+.buttons a{
+    text-decoration: none;
+    color: #000000;
+    margin-left: 30px;
+    font-size: 14px;
+    font-family: "Nato Sans", sans-serif;
+    font-weight: 100;
+    opacity: .7;
+    letter-spacing: .5px;
+
+}
+a:hover{
+    text-decoration: underline;
+    opacity: 1;
+    font-weight: 400;
+    text-underline-offset: 10px;
+    text-decoration-thickness: 1.5px;
+    /* line-height: 22px; */
+    /* scale: none; */
+}
+#download{
+    margin-top: 5px;
+    /* padding: 6px 24px; */
+   
+}
+.downloads{
+     border-style: none;
+     background-color: #000000;
+     color: #ffffff;
+     padding: 12px 24px 12px 24px;
+     border-radius: 26px 28px 0 26px;
+     font-size: 18px;
+}
+
+/* =========== ENd of our NAvigation bar=========== */
+
+/* ------------------Main content ---------------- */
+
+.main{
+    display: flex;
+    justify-content: space-between;
+    /* margin: 80px auto ; */
+    /* position: relative; */
+    /* top: 40%; */
+    /* align-items: center;
+    width: 85%; */
+    /* gap: 40%; */
+    background-color: #F4F6FA;
+   
+
+}
+
+.left{
+    margin: 50px 160px ;
+    /* font-weight: 700; */
+    font-family: "Noto Sans", "Noto Sans Fallback", system-ui, sans-serif;
+    /* font-size: 50px; */
+}
+.left h1{
+    font-weight: 700;
+    font-size: 48px;
+}
+.left p{
+font-size: 20px;
+font-weight: 400;
+line-height: 28px;
+color: oklab(0 0 0 / 0.8);
+line-height: 60px;
+}
+.left input{
+    margin-top:10px ;
+font-family: "Noto Sans", "Noto Sans Fallback", "Noto Sans", system-ui, sans-serif;
+/* line-height: 800px; */
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+width: 500px;
+color: black;
+padding: 16px 28px;
+background-color: #fff;
+border-style: none;
+border: 1px solid black;
+border-radius: 5px;
+}
+input:hover{
+
+    border: 1.5px solid #c5c935;
+
+}
+
+.left button{
+    width: 500px;
+    background-color: #F9C935;
+    font-family: "Noto Sans", "Noto Sans Fallback", "Noto Sans", system-ui, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+    color: rgb(26, 26, 26);
+    margin: 16px 0px 0px ;
+    padding: 16px 0px ;
+    border-radius: 6px;
+    border-style: none;
+
+}
+
+.img img{
+    width: 80%;
+    height: auto;
+    display: block;
+    margin: 80px auto;
+    /* margin-right: 1000px; */
+}
+
+/* ==========================Services Pages============================ */
+.services h1{
+margin: 30px 180px 0 180px ;
+font-family: "Noto Sans", "Noto Sans Fallback", "Noto Sans", system-ui, sans-serif;
+font-size: 36px;
+font-weight: 700;
+/* line-height: 40px; */
+color: oklab(0 0 0 / 0.85);
+/* text-decoration: underline 4px solid #F9C935;
+line-height: 20px; */
+}
+.heading::after{
+    content: "";
+    display: block;
+    width: 100px;
+    height: 4px;
+    background-color: #ffca20;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+.ourserv{
+    width: 85%;
+    margin: 60px auto;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+.cards img{
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    cursor: pointer;
+}
+/* ====== OFFER CARD=========== */
+.offer{
+    background-color: #F4F6FA;
+    margin-top: 20px;
+    padding-top: 30PX ;
+    margin-bottom: 0%;
+    padding-bottom: 80px;
+}
+
+.offerheading h1{
+    margin: 30px 180px 0 180px ;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 68.5714px;
+    color: rgb(0, 0, 0);
+}
+
+.offercard h1{
+    margin: 30px 100px 0 0 ;
+font-family: "Noto Sans", sans-serif;
+font-size: 18px;
+font-weight: 700;
+line-height: 23.4px;
+color: rgb(0, 0, 0);
+}
+
+.offercard p{
+  font-family: "Noto Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22.4px;
+  color: rgb(0, 0, 0);
+}
+.offerheading::after{
+    margin: 30px 180px 0 180px ;
+    content: "";
+    display: block;
+    width: 120px;
+    height: 4px;
+    background-color: #ffca20;
+    margin-top: 4px;
+    border-radius: 5px;
+}
+
+.offercard {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin: 40px auto 0 ;
+    padding: 0 20PX;
+}
+.offercard img{
+    width: 80%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* =========  Earning Page ======= */
+
+.earning{
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    justify-content: center;
+    gap: 70px;
+    width: 100%;
+    padding: 80px 2% ;
+    background-color: #1E4B82;
+    box-sizing: border-box;
+    margin-top: 0px;
+}
+
+.lEarn img{
+    width: 520px;
+    height: 430px;
+}
+.rEarn h1{
+font-family: "Noto Sans", sans-serif;
+font-size: 48px;
+font-weight: 700;
+line-height: 68.5714px;
+color: rgb(255, 255, 255);
+margin-top: 20px ;
+}
+.rEarn p {
+    font-family: "Noto Sans", sans-serif;
+font-size: 32px;
+font-weight: 400;
+line-height: 45.7143px;
+color: rgb(255, 255, 255);
+margin-top: 8%;
+
+
+}
+
+.rEarn button{
+font-family: "Noto Sans", sans-serif;
+font-size: 30px;
+font-weight: 700;
+line-height: 42.8571px;
+color: rgb(0, 0, 0);
+background-color: #FFCA21;
+border-radius: 35px;
+padding: 12px 18px 12px 18px;
+margin-top: 40px;
+/* margin-left: -20px; */
+    border-style: none;
+
+
+}
+
+.lEarnHeading::after{
+    /* margin: 30px 180px 0 180px ;  */
+    content: "";
+    display: block;
+    width: 120px;
+    height: 4px;
+    background-color: #ffca20;
+    margin-top: 4px;
+    border-radius: 5px;
+}
+
+/* ============= Download page =================== */
+.dwl{
+    width: 100% ;
+    padding: 40px 0 100px;
+    background-color: #f5f5f5;
+    text-align: center;
+}
+.dwl h1{
+font-family: "Noto Sans", sans-serif;
+font-size: 48px;
+font-weight: 700;
+line-height: 68.5714px;
+color: rgb(0, 0, 0);
+position: relative;
+margin-bottom: 60px;
+}
+
+.dwl h1::after{
+    /* margin: 30px 180px 0 180px ;  */
+    content: "";
+    position: absolute;
+    bottom: -15px;
+    left: 580px;
+    width: 130px;
+    height: 4px;
+    background-color: #ffca28;
+    /* margin-top: 4px; */
+    /* border-radius: 5px; */
+}
+
+.dlcards{
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+    gap: 40px;
+    /* padding: 0.5%; */
+    /* width: 480px;
+    height: 168px; */
+
+}
+.dlcards img{
+    width: 483px;
+    height: 168px;
+    object-fit: contain;
+    cursor: pointer;
+    /* flex-shrink: 0; */
+}
+
+/* ================ footer section ========== */
+.footer{
+    width: 100%;
+    background-color: #000;
+    color: #fff;
+    padding: 50px 0 30px ;
+}
+.footer-container{
+    width: 75%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.footer-col{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.footer-col:last-child{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+
+}
+.footer-col h3{
+    font-family: "Noto Sans", sans-serif;
+font-size: 16px;
+font-weight: 600;
+line-height: 26px;
+color: rgb(255, 255, 255);
+}
+.footer-col img{
+    width: 150px;
+    height: auto;
+    cursor: pointer;
+    margin-top: 10px;
+
+}
+.footer-col:last-child h3{
+    margin: 0;
+    text-align: center;
+}
+.footer-col a{
+    text-decoration: none;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+    color: rgb(255, 255, 255);
+}
+
+.social-icon {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-icon i {
+    font-size: 22px;
+    color: white;
+    cursor: pointer;
+}
+.footer hr{
+    border: none;
+    height: 1px;
+    width: 100%;
+    padding: 0;
+    margin: 25px auto;
+    background-color: black;
+    background: linear-gradient(
+        to right ,
+        transparent,
+        rgb(33, 33, 33),
+        transparent
+    );
+}
+.copyright{
+    font-family: "Noto Sans", sans-serif;
+font-size: 14px;
+font-weight: 400;
+opacity: .6;
+line-height: 23px;
+color: rgb(255, 255, 255);
+text-align: center;
+margin-top: 30px;
+
+}
